@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Rishi Kumar Singh, Computer Science Engineer & Web Developer.">
+    <title>Rishi Kumar Singh | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Animation Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo" aria-label="Home">
+                <span class="logo-text">&lt;Rishi /&gt;</span>
+            </a>
+            
+            <button class="hamburger" id="hamburger" aria-label="Toggle Navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <!-- Theme Toggle Button -->
+                <li>
+                    <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="hero-content">
+                <div class="hero-text-container">
+                    <p class="greeting reveal-up">Hello, World! <span class="wave">👋</span></p>
+                    <h1 class="name reveal-up delay-1">I'm <span class="gradient-text">Rishi Kumar Singh</span></h1>
+                    
+                    <div class="typing-container reveal-up delay-2">
+                        <span id="typed-text"></span><span class="cursor">|</span>
+                    </div>
+                    
+                    <p class="hero-description reveal-up delay-3">
+                        Passionate about solving complex problems and building efficient software solutions.
+                    </p>
+                    
+                    <div class="hero-buttons reveal-up delay-4">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Projects</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary glass">
+                            <span>Contact Me</span>
+                            <i class="fa-regular fa-envelope"></i>
+                        </a>
+                        <!-- Download resume link -->
+                        <a href="Images/Rishi_Resume (7).pdf" class="btn btn-outline" target="_blank" download="Rishi_Kumar_Singh_Resume.pdf">
+                            <span>Resume</span>
+                            <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="social-links reveal-up delay-5">
+                        <a href="https://github.com/rishisingh45" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://linkedin.com/in/rishisingh45" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="mailto:rishi2027cgc@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-down" aria-label="Scroll Down">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container reveal">
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="about-content glass-card">
+                    <div class="about-text">
+                        <p>
+                            I am a <strong>B.Tech Computer Science</strong> student at CGC University Mohali with strong expertise in Java, C++, Data Structures, Algorithms, and Web Development.
+                        </p>
+                        <p>
+                            My journey in tech is driven by a profound passion for solving complex, real-world problems and building software solutions that are not only functional but highly efficient.
+                        </p>
+                        <p>
+                            When I'm not coding, I am constantly exploring new technologies or refining my problem-solving skills on platforms like LeetCode and GeeksforGeeks.
+                        </p>
+                    </div>
+                    <!-- Decorative element or image placeholder -->
+                    <div class="about-visual">
+                        <div class="code-window">
+                            <div class="window-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="window-body">
+                                <pre><code><span class="keyword">const</span> <span class="variable">developer</span> = {
+  <span class="property">name</span>: <span class="string">"Rishi Kumar Singh"</span>,
+  <span class="property">education</span>: <span class="string">"CGC University Mohali"</span>,
+  <span class="property">passion</span>: [
+    <span class="string">"Problem Solving"</span>,
+    <span class="string">"Web Development"</span>,
+    <span class="string">"Algorithms"</span>
+  ],
+  <span class="method">solveProblem</span>: <span class="keyword">function</span>() {
+    <span class="keyword">return</span> <span class="string">"Solution Deployed 🚀"</span>;
+  }
+};</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container reveal">
+                <div class="section-header">
+                    <h2 class="section-title">My Toolbox</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Programming -->
+                    <div class="skill-category glass-card">
+                        <div class="category-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Programming</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Java</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-bg"><div class="progress-bar" data-width="90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>C++</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bg"><div class="progress-bar" data-width="85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Python</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="progress-bg"><div class="progress-bar" data-width="75%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Web Dev -->
+                    <div class="skill-category glass-card">
+                        <div class="category-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Web Development</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>HTML5</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="progress-bg"><div class="progress-bar" data-width="95%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>CSS3 / Animations</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-bg"><div class="progress-bar" data-width="90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>JavaScript (ES6+)</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bg"><div class="progress-bar" data-width="85%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Core CS -->
+                    <div class="skill-category glass-card">
+                        <div class="category-icon"><i class="fa-solid fa-network-wired"></i></div>
+                        <h3>Core Computer Science</h3>
+                        <div class="skill-pills">
+                            <span class="pill">Data Structures</span>
+                            <span class="pill">Algorithms</span>
+                            <span class="pill">DBMS</span>
+                            <span class="pill">Operating Systems</span>
+                            <span class="pill">Computer Networks</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-category glass-card">
+                        <div class="category-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                        <h3>Tools & Tech</h3>
+                        <div class="skill-pills">
+                            <span class="pill"><i class="fa-brands fa-git-alt"></i> Git</span>
+                            <span class="pill"><i class="fa-brands fa-github"></i> GitHub</span>
+                            <span class="pill">MongoDB</span>
+                            <span class="pill">SQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container reveal">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card">
+                        <div class="project-img-container">
+                            <div class="project-placeholder bg-gradient-1">
+                                <i class="fa-solid fa-memory"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/rishisingh45" class="btn-icon" aria-label="GitHub Repo" target="_blank"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="btn-icon" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Virtual Memory Management Simulator</h3>
+                            <p>A web-based simulator implementing FIFO and LRU page replacement algorithms for analyzing page faults.</p>
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Algorithms</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card">
+                        <div class="project-img-container">
+                            <div class="project-placeholder bg-gradient-2">
+                                <i class="fa-solid fa-desktop"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/rishisingh45" class="btn-icon" aria-label="GitHub Repo" target="_blank"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="btn-icon" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Responsive Web App</h3>
+                            <p>A responsive website built using semantic HTML, custom CSS, and vanilla JavaScript with dynamic navigation and interactive features.</p>
+                            <div class="project-tech">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>Responsive Design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Achievements -->
+        <section id="experience" class="experience section">
+            <div class="container reveal">
+                <div class="grid-2-col">
+                    <!-- Timeline col -->
+                    <div class="timeline-column">
+                        <div class="section-header">
+                            <h2 class="section-title">Experience</h2>
+                            <div class="section-line"></div>
+                        </div>
+                        
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content glass-card">
+                                    <span class="timeline-date">June 2025 – July 2025</span>
+                                    <h3>Web Development Intern</h3>
+                                    <h4>A2IT Mohali</h4>
+                                    <p>Worked on responsive web applications using HTML, CSS, and JavaScript.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content glass-card">
+                                    <span class="timeline-date">Past</span>
+                                    <h3>Frontend Development Training</h3>
+                                    <h4>Geekstack</h4>
+                                    <p>Gained fundamental knowledge and hands-on experience in modern frontend web technologies.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Achievements & Certifications col -->
+                    <div class="achievements-column">
+                        <div class="section-header">
+                            <h2 class="section-title">Achievements</h2>
+                            <div class="section-line"></div>
+                        </div>
+                        <div class="glass-card list-card mb-4">
+                            <ul>
+                                <li>
+                                    <i class="fa-solid fa-trophy highlight"></i>
+                                    <span>Secured <strong>3rd</strong> position in Diploma in Computer Science and Engineering</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-code highlight"></i>
+                                    <span>Solved <strong>600+</strong> coding problems on LeetCode, CodeChef, and GeeksforGeeks</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="section-header mt-5">
+                            <h2 class="section-title">Certifications</h2>
+                            <div class="section-line"></div>
+                        </div>
+                        <div class="glass-card list-card cert-grid">
+                            <!-- To add real images, add a data-image attribute pointing to your file (e.g., data-image="assets/ai-cert.jpg") -->
+                            <div class="cert-item" tabindex="0" data-image="Images/ai%20(1).pdf"><i class="fa-solid fa-certificate"></i> Artificial Intelligence (IIT Patna)</div>
+                            <div class="cert-item" tabindex="0" data-image="Images/java%20.pdf"><i class="fa-brands fa-java"></i> Java (IIT Bombay)</div>
+                            <div class="cert-item" tabindex="0" data-image="Images/python%20.pdf"><i class="fa-brands fa-python"></i> Python (IIT Bombay)</div>
+                            <div class="cert-item" tabindex="0" data-image="Images/linux.pdf"><i class="fa-brands fa-linux"></i> Linux (IIT Bombay)</div>
+                            <div class="cert-item" tabindex="0" data-image="Images/IT_Essentials_certificate_therishi098-gmail-com_f8c07621-c793-460a-9ce3-b1c8e5c5059f.pdf"><i class="fa-solid fa-network-wired"></i> Cisco IT Essentials</div>
+                            <div class="cert-item" tabindex="0" data-image="Images/Networking_Essentials_certificate_therishi098-gmail-com_7a8fb809-d01c-4461-a075-dfadce1866b4.pdf"><i class="fa-solid fa-server"></i> Networking Essentials</div>
+                            <div class="cert-item" tabindex="0" data-image="Images/Introduction_to_Cybersecurity_certificate_therishi098-gmail-com_5497865b-7dc3-4cbb-81b3-b6100b44f87b.pdf"><i class="fa-solid fa-shield-halved"></i> Cybersecurity</div>
+                            <div class="cert-item" tabindex="0" data-image="Images/IoT_Fundamentals-_Connecting_Things_certificate_therishi098-gmail-com_0a84b969-c1c8-4993-bfd7-a1006b29858d.pdf"><i class="fa-solid fa-microchip"></i> IoT Fundamentals</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container reveal">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-line mx-auto"></div>
+                </div>
+                
+                <div class="contact-container">
+                    <div class="contact-info glass-card">
+                        <h3>Let's Connect</h3>
+                        <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+                        
+                        <div class="info-items">
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <h4>Location</h4>
+                                    <p>Chandigarh, India</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <a href="mailto:rishi2027cgc@gmail.com">rishi2027cgc@gmail.com</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-social">
+                            <a href="https://github.com/rishisingh45" target="_blank" class="social-btn"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://linkedin.com/in/rishisingh45" target="_blank" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form glass-card" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" required placeholder=" " class="form-control">
+                            <label for="name" class="form-label">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required placeholder=" " class="form-control">
+                            <label for="email" class="form-label">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" required placeholder=" " class="form-control">
+                            <label for="subject" class="form-label">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" required placeholder=" " class="form-control" rows="5"></textarea>
+                            <label for="message" class="form-label">Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">
+                            <span>Send Message</span>
+                            <i class="fa-regular fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Rishi Kumar Singh. All rights reserved.</p>
+            <p class="built-with">Built with HTML, CSS & JS 🚀</p>
+        </div>
+    </footer>
+
+    <!-- Certificate Modal -->
+    <div id="cert-modal" class="cert-modal">
+        <div class="cert-modal-content glass-card">
+            <button class="close-modal" id="close-modal" aria-label="Close Modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="cert-icon-large" id="modal-cert-icon"></div>
+            <h3 id="modal-cert-title">Certificate Title</h3>
+            
+            <!-- This will show if the certificate HAS an image -->
+            <div class="cert-actual-img-container" id="modal-cert-img-container" style="display: none;">
+                <img id="modal-cert-img" src="" alt="Certificate" class="cert-actual-img">
+                <iframe id="modal-cert-pdf" src="" class="cert-actual-img" style="display: none; height: 400px; width: 100%; border: none;"></iframe>
+            </div>
+
+            <!-- This will show if the certificate does NOT have an image -->
+            <div class="cert-placeholder-img bg-gradient-2" id="modal-cert-placeholder">
+                <i class="fa-solid fa-award"></i>
+                <p>Verified Credential</p>
+            </div>
+            
+            <p class="cert-org" id="modal-cert-org">Issued to Rishi Kumar Singh</p>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i class="fa-solid fa-circle-info"></i>
+        <span id="toast-message">Feature activated!</span>
+    </div>
+
+    <!-- Custom Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
